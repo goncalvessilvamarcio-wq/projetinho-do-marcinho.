@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Agrinho 2026 - O Guardião da Plantação</title>
+</head>
+<body>
+
+  <!-- Painel Superior de Informações -->
+  <header>
+    <h1>🌾 O Guardião da Plantação</h1>
+    <div class="status-bar">
+      <div class="status-item">Fase: <span id="fase-id" class="destaque">1</span></div>
+      <div class="status-item">Pontos: <span id="score" class="destaque">0</span></div>
+      <div class="status-item">Moedas: 🪙<span id="moedas" class="destaque">0</span></div>
+      <div class="status-item">Vidas: <span id="vidas" class="destaque">❤️❤️❤️</span></div>
+    </div>
+    <div class="alertas-container">
+      <div id="alerta-escudo" class="alerta escondido">🛡️ RESISTÊNCIA +12s ATIVA!</div>
+      <div id="alerta-chuva" class="alerta escondido" style="background:#42a5f5; color:white;">🌟 CHUVA DO BEM ATIVA!</div>
+    </div>
+  </header>
+
+  <!-- Área Principal do Jogo -->
+  <main class="game-container fase1" id="gameArea">
+    <div id="nome-fase">Horta Comunitária</div>
+
+    <!-- O Personagem do Jogador -->
+    <div id="jogador">🌾</div>
+    
+    <!-- Tela Inicial com Loja de Skins Integrada -->
+    <div id="tela-inicial" class="menu-tela">
+      <h2>Guardião da Plantação 👨‍🌾</h2>
+      <p>Pegue os ❓ caindo para ganhar poderes especiais!</p>
+      
+      <div class="loja-container">
+        <h3>🛒 Loja de Skins</h3>
+        <p class="moedas-loja">Suas Moedas: 🪙<span id="moedas-loja-qtd">0</span></p>
+        
+        <div class="grid-skins">
+          <button class="btn-skin selecionado" data-emoji="🌾" data-preco="0">🌾 Espantalho<br><small>Grátis</small></button>
+          <button class="btn-skin bloqueado" data-emoji="🪓" data-preco="50">🪓 Lenhador<br><small>50 Moedas</small></button>
+          <button class="btn-skin bloqueado" data-emoji="🤠" data-preco="50">🤠 Fazendeiro<br><small>50 Moedas</small></button>
+          <button class="btn-skin bloqueado" data-emoji="🌳" data-preco="20">🌳 Árvore<br><small>20 Moedas</small></button>
+          <button class="btn-skin bloqueado" data-emoji="🥦" data-preco="20">🥦 Brócolis<br><small>20 Moedas</small></button>
+          <button class="btn-skin bloqueado" data-emoji="🍓" data-preco="20">🍓 Morango<br><small>20 Moedas</small></button>
+        </div>
+      </div>
+
+      <button id="btn-iniciar">Iniciar Jogo 🚀</button>
+    </div>
+
+    <!-- Tela de Fim de Jogo -->
+    <div id="game-over" class="menu-tela escondido">
+      <h2>Fim de Jogo! 🛑</h2>
+      <p id="motivo-derrota">A lavoura acumulou muitos danos.</p>
+      <p>Pontos nesta rodada: <strong id="pontos-finais">0</strong></p>
+      <button id="btn-reiniciar">Voltar ao Menu 🔄</button>
+    </div>
+  </main>
+
+  <!-- Rodapé Informativo -->
+  <footer>
+    <p>Projeto Agrinho 2026 • Coisas boas: +1 🪙 | Coisas ruins: -1 🪙</p>
+  </footer>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
